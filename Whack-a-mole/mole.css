@@ -1,0 +1,70 @@
+body{
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    text-align: center;
+    background: url(./bg.png);
+    background-size:cover;
+    margin: 0;
+}
+
+h1 {
+    font-size: 48px;
+    color: white;
+    text-shadow: 3px 3px 0px #2e7d32,
+    6px 6px 0px #1b5e20;
+    margin-top: 20px;
+}
+
+#score {
+    font-size: 32px;
+    color: #f6ff00;
+    text-shadow: 2px 2px 0px #000;
+    margin-bottom: 15px;
+}
+
+#board {
+    width:540px;
+    height: 540px;
+    background-color:rgb(89, 255, 89);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+
+    background: url("./board.png");
+    background-size: cover;
+    border:3px solid white;
+    border-radius: 25px;
+}
+
+#board div {
+    width: 155px;
+    height: 155px;
+    background-image: url("./pipe.png");
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+#board div img {
+    position: absolute;
+    top: -2px;
+    left: 75%;
+    transform: translateX(-50%);
+    width: 110px;
+    height: auto;
+    animation: popUp 0.2s ease-out;
+
+
+    user-select:none;
+    -moz-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select:none;
+    -ms-user-select: none;
+}
+
+@keyframes popUp {
+    0% {transform: translateX(-50%) scale(0.6); }
+    70% {transform: translateX(-50%) scale(1.1); }
+    100% {transform: translateX(-50%) scale(1); }
+}
